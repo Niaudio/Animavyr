@@ -26,10 +26,10 @@ Animavyr brings the full animation pre-production and AI-assisted visual pipelin
 Animavyr is distributed as one Windows x64 application with edition feature gating:
 
 - **Pure Soul**: Free core workspace for local story, asset, and foundational production management.
-- **Hybrid Soul** and **Sovereign Soul**: Paid one-time editions unlocking expanded AI assistance, ComfyUI workflow automation, batch generation, and advanced production features.
+- **Sovereign Soul**: Paid one-time edition unlocking expanded AI assistance, ComfyUI workflow automation, batch generation, and advanced production features.
 - **Production Pack**: Optional add-on providing audio and motion asset organization, 360° VR panoramas in World View, dialogue version tracking, production progress tracking, and NLE project export.
 
-Paid licenses are one-time, non-subscription licenses; Gumroad acts as merchant of record and license key issuer (activating a Gumroad key requires an App version that supports it). See [EULA.md](EULA.md) and [PRIVACY.md](PRIVACY.md) for governing terms.
+Paid licenses are one-time, non-subscription licenses sold and fulfilled through our authorized payment platform (merchant of record), which processes checkout and issues license keys. Activating a paid license key requires an App version that supports it. See [EULA.md](EULA.md) and [PRIVACY.md](PRIVACY.md) for governing terms.
 
 ## Download
 

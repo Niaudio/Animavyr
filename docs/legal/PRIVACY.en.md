@@ -1,6 +1,6 @@
 # Animavyr Privacy Policy
 
-Last updated: 2026-11-26
+Last updated: 2026-12-08
 
 ## 1. Scope and Contact
 
@@ -16,7 +16,7 @@ Using the App does not automatically upload your projects or assets to our serve
 
 ## 3. Licensing and Updates
 
-When activating, revalidating, or deactivating a paid license, the App sends a license key or license identifier, a randomly generated installation identifier, license type, and necessary verification data to our licensing service. Gumroad will issue license keys for licenses sold through its platform. Activating a Gumroad key requires a version of the App that supports it. The installation identifier 【does not contain hardware fingerprints and is not used to track usage behavior】. This data provides licensing, manages activated devices, and prevents abuse; it does not include your stories or creative assets. Without the necessary data, paid-license activation cannot be completed.
+When activating, revalidating, or deactivating a paid license, the App sends a license key or license identifier, a randomly generated installation identifier, license type, and necessary verification data to our licensing service. Our authorized payment platform (merchant of record) issues license keys for licenses sold through its platform. Activating a paid license key requires a version of the App that supports it. The licensing service (Cloudflare Workers and Cloudflare D1) receives the license key and randomly generated installation identifier, and stores only irreversible salted hashes of the key and installation identifier, along with license tier, activation/deactivation timestamps, and license status; it does not store buyer names, email addresses, or payment details. The installation identifier is randomly generated and 【does not contain hardware fingerprints and is not used to track usage behavior】. This data provides licensing, manages activated devices, and prevents abuse; it does not include your stories or creative assets. Without the necessary data, paid-license activation cannot be completed.
 
 GitHub provides App updates and installer downloads. When checking for or downloading them, GitHub and network providers may process IP addresses, request times, and device/software technical information under their privacy policies.
 
@@ -31,7 +31,7 @@ Check asset licenses, confidentiality requirements, and endpoint privacy policie
 
 ## 5. Payments, Website, and Support
 
-Gumroad is the merchant of record for Animavyr licenses purchased through its platform. It processes payments and orders and issues license keys. Gumroad may handle checkout contact information, order details, payment data, and license keys. Cloudflare hosts the website.
+Our authorized payment platform acts as the merchant of record for Animavyr licenses purchased through its platform. It processes payments and orders and issues license keys, and may handle checkout contact information, order details, payment data, and license keys. Cloudflare hosts the website.
 
 When you contact support, we process your contact email, description, and any order, version, or error information you choose to provide. Mail to support@animavyr.com is forwarded through Cloudflare to Google Gmail. The website form sends mail through Resend and uses short-lived abuse-prevention identifiers and counters. Do not submit passwords, complete license keys, or unnecessary private creative content.
 
@@ -41,9 +41,9 @@ Support content is used only to respond, resolve issues, and handle necessary tr
 
 | Provider | Purpose | Data Potentially Processed |
 | --- | --- | --- |
-| Gumroad | Merchant of record, payment and order processing, license key issuance | Checkout contact information, order and payment data, license keys |
+| Authorized payment platform (Merchant of Record) | Merchant of record, payment and order processing, license key issuance | Checkout contact information, order and payment data, license keys |
 | GitHub | Updates and downloads | IP addresses, request times, technical information |
-| Cloudflare | Website delivery, security, and email forwarding | Network connection data, forwarded mail |
+| Cloudflare | Website delivery, license verification and seat management (Workers / D1), security, and email forwarding | Network connection data, salted license-key and installation-identifier hashes, license status, forwarded mail |
 | Google Gmail | Receiving support email | The email content you send |
 | Resend | Sending website form submissions | Form content, contact email |
 
@@ -62,6 +62,7 @@ The App does not send usage analytics, automatic crash reports, or advertising-t
 | Data | Main Purpose | Retention Period |
 | --- | --- | --- |
 | License and transaction records | Providing licensing, meeting legal obligations, and resolving disputes | As needed to provide licensing, meet legal obligations, and resolve disputes |
+| Salted license hashes and activation seat records | Verifying licenses, managing single-device activation seats, and handling deactivation, refund, or dispute status | Retained for the active license period and any necessary dispute-handling period; deactivated seat records may be periodically purged or de-identified according to operational needs |
 | Support records | Responding and resolving issues | 12 months after resolution, then deletion or de-identification, except where continued retention is necessary for legal, transaction, or dispute purposes |
 | Abuse-prevention identifiers and counters | Preventing abuse | Expire according to their purpose; current website-form rate-limit records last approximately 10 minutes |
 

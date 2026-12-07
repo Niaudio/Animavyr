@@ -1,6 +1,6 @@
 # Animavyr End User License Agreement
 
-Last updated: 2026-11-26
+Last updated: 2026-12-08
 
 ## 1. License Grant
 
@@ -8,13 +8,13 @@ Animavyr (the "App") is proprietary software provided by Niaudio ("we", "us", or
 
 This agreement does not transfer ownership of the App's source code, interface design, branding, documentation, workflow integrations, trade names, visual assets, or other intellectual property. All rights not expressly granted are reserved by us.
 
-This agreement and the Animavyr Terms of Service (version 2026-11-26) apply together. The Terms of Service govern purchases, billing, and prohibited uses; this agreement governs the software license grant, technical use restrictions, third-party components, and software-use warranties and liability limitations. Section 6 of the Terms of Service applies to all App editions and third-party tools and endpoints connected through the App. Section 2 of this agreement includes the same version of the prohibited uses for offline reading. The Terms of Service are available on the Terms of Service page of the official Animavyr website. Neither document overrides mandatory applicable law or non-waivable consumer rights.
+This agreement and the Animavyr Terms of Service (version 2026-12-08) apply together. The Terms of Service govern purchases, billing, and prohibited uses; this agreement governs the software license grant, technical use restrictions, third-party components, and software-use warranties and liability limitations. Section 6 of the Terms of Service applies to all App editions and third-party tools and endpoints connected through the App. Section 2 of this agreement includes the same version of the prohibited uses for offline reading. The Terms of Service are available on the Terms of Service page of the official Animavyr website. Neither document overrides mandatory applicable law or non-waivable consumer rights.
 
 ### Editions, License Files, and Feature Gating
 
-Animavyr is offered in Pure Soul, Hybrid Soul, and Sovereign Soul editions with different feature scopes. Unless otherwise agreed in writing, the App runs with the Pure Soul feature set when no license file is installed, the license file is missing, expired, has the wrong product code, or fails signature verification.
+Animavyr is offered in Pure Soul and Sovereign Soul editions with different feature scopes (plus the separately licensed Production Pack). Unless otherwise agreed in writing, the App runs with the Pure Soul feature set when no license file is installed, the license file is missing, expired, has the wrong product code, or fails signature verification.
 
-Hybrid Soul and Sovereign Soul features require a valid license. A license key obtained through Gumroad must be activated in a version of the App that supports it. The App's native layer reads and verifies the license file. The frontend only receives the verified edition and feature list. You may not modify, forge, resell, share, or bypass license files, feature gates, upgrade prompts, or other access-control mechanisms.
+Sovereign Soul and Production Pack features require a valid license. A license key obtained through our authorized payment platform must be activated in a version of the App that supports it. The App's native layer reads and verifies the license file. The frontend only receives the verified edition and feature list. You may not modify, forge, resell, share, or bypass license files, feature gates, upgrade prompts, or other access-control mechanisms.
 
 Feature gating may appear as visible locked entries, upgrade prompts, disabled controls, or service-layer refusal to execute restricted actions. We may adjust edition features, pricing, upgrade paths, and license verification flows according to product specifications, license plans, or distribution platform requirements.
 
@@ -30,7 +30,7 @@ Except where expressly permitted by applicable law and not waivable by contract,
 - Use the App to create, distribute, or facilitate infringing, fraudulent, counterfeit, non-consensual deepfake, harassing, illegal surveillance, or otherwise unlawful content.
 - Bypass licensing, payment, access-control, security, or technical-protection measures.
 
-### Prohibited Uses (offline copy of Section 6 of the Terms of Service, version 2026-11-26)
+### Prohibited Uses (offline copy of Section 6 of the Terms of Service, version 2026-12-08)
 
 Animavyr is a creative production-management tool. You may not use Animavyr, or any third-party tool or endpoint connected through it, to:
 

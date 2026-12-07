@@ -26,10 +26,10 @@ Animavyr 將動畫前製與 AI 輔助視覺工作流整合在單一 local-first 
 Animavyr 以單一 Windows x64 應用程式提供，並依授權解鎖對應功能：
 
 - **Pure Soul**：免費基礎版本，提供核心本機故事、素材與基礎製作流程管理。
-- **Hybrid Soul** 與 **Sovereign Soul**：一次性買斷付費版本，解鎖進階 AI 協作、ComfyUI 工作流自動化、批次生成與進階製作功能。
+- **Sovereign Soul**：一次性買斷付費版本，解鎖進階 AI 協作、ComfyUI 工作流自動化、批次生成與進階製作功能。
 - **Production Pack**：選購擴充包，提供音訊與動態素材整理、世界觀 360° VR 全景、對白版本追蹤、製作進度追蹤與 NLE 剪輯專案匯出。
 
-付費授權為一次性、非訂閱制；Gumroad 為交易賣方（Merchant of Record）與授權金鑰核發方（啟用 Gumroad 金鑰須使用支援該金鑰的 App 版本）。完整條款請參閱[終端使用者授權協議](docs/legal/EULA.zh-TW.md)與[隱私權政策](docs/legal/PRIVACY.zh-TW.md)。
+付費授權為一次性、非訂閱制，透過授權合作之付款平台（交易賣方，Merchant of Record）處理結帳並核發授權金鑰；啟用付費金鑰須使用支援該金鑰的 App 版本。完整條款請參閱[終端使用者授權協議](docs/legal/EULA.zh-TW.md)與[隱私權政策](docs/legal/PRIVACY.zh-TW.md)。
 
 ## 下載
 
