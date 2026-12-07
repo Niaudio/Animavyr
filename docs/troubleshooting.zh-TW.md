@@ -11,9 +11,17 @@
 ## LM Studio 或 ComfyUI 無法連線
 
 - 確認服務正在執行。
-- 確認 Animavyr 設定的服務位址與連接埠相符。
+- 確認 Animavyr 設定的服務位址與連接埠相符（本機或區域網路）。
+- 首次儲存端點、測試連線或抓取模型時，請先勾選兩項第三方端點確認聲明。
 - 檢查服務本身的 logs 與防火牆設定。
+- 若 ComfyUI 無法連線，請先恢復服務連線，再解析工作流節點與參數。
 - 檢查匯入的工作流或自訂節點是否需要外部服務位址。
+
+## Blender Bridge 或 ComfyUI Node I/O Labeler 未顯示
+
+- **Blender Bridge**：請確認只安裝符合 Blender 版本的單一 ZIP（Blender 4.2 以上用 Extension ZIP；4.0／4.1 用 Legacy Add-on ZIP），於偏好設定啟用後重新啟動 Blender。
+- **ComfyUI Node I/O Labeler**：確認 `animavyr_node_io_labeler/` 已直接解壓至 `ComfyUI/custom_nodes/`，若存在舊的 `comfyui-node-io-labeler/` 請先移出，接著重啟 ComfyUI 並重新整理瀏覽器；同時確認 ComfyUI 前端支援擴充命令、快捷鍵、節點選單與 graph change transaction。
+- 請注意，Animavyr App 內建更新器只更新 App 本身，選用配套工具須從 GitHub Release 頁面另行下載更新。
 
 ## 專案或媒體檔案無法使用
 

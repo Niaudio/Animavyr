@@ -1,68 +1,76 @@
 # Animavyr Privacy Policy
 
-Last updated: 2026-05-30
+Last updated: 2026-11-26
 
-## 1. Summary
+## 1. Scope and Contact
 
-Animavyr does not collect user account data, usage analytics, crash reports, cloud project content, or telemetry by default. The App is designed to keep stories, characters, scenes, images, videos, audio, workflows, and output files in the user's local workspace or browser storage.
+This policy explains how the Taiwan-based operator providing Animavyr under the individual trading name Niaudio ("we", "us", or "our") handles data relating to the website, App, license purchases, and support. For privacy or personal-data questions, contact support@animavyr.com.
 
-## 2. Data Stored Locally
+Animavyr is designed to keep creative data locally. Licensing, updates, payments, support, and third-party tools you configure may require network processing. This policy does not replace the privacy policies of third-party services.
 
-The App may store the following data on your device:
+## 2. Projects and Local Data
 
-- The workspace handle you choose and the contents of your project folders.
-- Project settings, workflow settings, prompt templates, AI Copilot templates, and interface preferences.
-- Local settings, recently used projects, UI state, and browser authorization information in IndexedDB.
-- Text, images, videos, audio, workflow JSON, metadata, and output files that you create or import.
-- Local license files, license state, edition information, and expiration dates used by the Tauri desktop build.
+Stories, assets, workflows, and outputs are stored by default in the local workspace you choose. The App also stores settings, recent-use records, folder permissions, license state, and the version, time, and checkbox results of third-party tool use confirmations on your device.
 
-This data is primarily kept on your local disk or in browser storage. By default, Animavyr does not send this data to servers controlled by Animavyr.
+Using the App does not automatically upload your projects or assets to our servers. You manage, back up, and delete local data yourself.
 
-License verification currently uses local offline validation. The license file may be placed at `license.animavyr.json` in the App configuration directory, or selected through the `ANIMAVYR_LICENSE_FILE` environment variable. If server activation, account login, or online license synchronization is added later, Animavyr will update this policy before enabling it and explain the data that will be transmitted.
+## 3. Licensing and Updates
 
-## 3. Local AI / Generation Services and Custom Workflow Endpoints
+When activating, revalidating, or deactivating a paid license, the App sends a license key or license identifier, a randomly generated installation identifier, license type, and necessary verification data to our licensing service. Gumroad will issue license keys for licenses sold through its platform. Activating a Gumroad key requires a version of the App that supports it. The installation identifier 【does not contain hardware fingerprints and is not used to track usage behavior】. This data provides licensing, manages activated devices, and prevents abuse; it does not include your stories or creative assets. Without the necessary data, paid-license activation cannot be completed.
 
-The App currently directly supports only locally run or user-connected LM Studio and ComfyUI. When you run AI analysis, prompt assistance, image / video / audio generation, workflow tasks, or resource coordination, the App may send the following data to the local LM Studio or ComfyUI endpoints you configure:
+GitHub provides App updates and installer downloads. When checking for or downloading them, GitHub and network providers may process IP addresses, request times, and device/software technical information under their privacy policies.
 
-- Prompts, story excerpts, character settings, scene descriptions, camera information, and user instructions.
-- Reference images, videos, audio, or compressed / transformed versions of them.
-- ComfyUI workflow JSON, node parameters, generation settings, task IDs, and status queries.
-- Output file URLs or file requests needed to retrieve generated results.
+## 4. Third-Party Tools You Connect
 
-ComfyUI workflows, custom nodes, or model nodes that you import or customize may include external API calls. When you run such workflows, the data listed above may be transmitted to service endpoints configured by you or specified by the workflow. Animavyr does not control those endpoints' data retention, logs, models, network security, license terms, or privacy policies. You are responsible for verifying whether an endpoint is trusted, local or cloud-hosted, and suitable for confidential project materials or client data.
+Animavyr does not include or host any model. Running LM Studio, ComfyUI, or custom workflows sends prompts, story excerpts, reference assets, workflow parameters, and task information to endpoints configured by you or specified by the workflow.
 
-## 4. No Telemetry by Default
+- An endpoint on your computer: data between the App and that local endpoint does not pass through Animavyr's servers. If the workflow or its nodes call external services, data may still leave your device.
+- An endpoint in an external cloud: the service processes the data under its own retention, usage, and security practices.
 
-The current version does not collect by default:
+Check asset licenses, confidentiality requirements, and endpoint privacy policies before submitting data. A third-party tool use confirmation only indicates that you have read the notice; it does not constitute consent to any personal-data processing.
 
-- App usage analytics.
-- Automatic crash reports.
-- Device identifiers or advertising identifiers.
-- Cloud project content.
-- User behavior analytics events.
+## 5. Payments, Website, and Support
 
-If telemetry, error reporting, cloud backup, account login, or synchronization services are offered in the future, Animavyr will update this policy before collection begins, explain the data categories, purposes, retention periods, third-party processors, and opt-out method, and provide any required consent or opt-out choices.
+Gumroad is the merchant of record for Animavyr licenses purchased through its platform. It processes payments and orders and issues license keys. Gumroad may handle checkout contact information, order details, payment data, and license keys. Cloudflare hosts the website.
 
-## 5. File System Access API and Browser Permissions
+When you contact support, we process your contact email, description, and any order, version, or error information you choose to provide. Mail to support@animavyr.com is forwarded through Cloudflare to Google Gmail. The website form sends mail through Resend and uses short-lived abuse-prevention identifiers and counters. Do not submit passwords, complete license keys, or unnecessary private creative content.
 
-The App uses the browser File System Access API to read and write the workspace you choose. You can revoke folder access through your browser permission settings.
+Support content is used only to respond, resolve issues, and handle necessary transactions, not for marketing without permission.
 
-If permission expires, the App may ask you to reauthorize the workspace so it can continue reading and writing project data. Revoking permission does not automatically delete project files from your local disk.
+### Service Providers
 
-## 6. Retention and Deletion
+| Provider | Purpose | Data Potentially Processed |
+| --- | --- | --- |
+| Gumroad | Merchant of record, payment and order processing, license key issuance | Checkout contact information, order and payment data, license keys |
+| GitHub | Updates and downloads | IP addresses, request times, technical information |
+| Cloudflare | Website delivery, security, and email forwarding | Network connection data, forwarded mail |
+| Google Gmail | Receiving support email | The email content you send |
+| Resend | Sending website form submissions | Form content, contact email |
 
-You can delete workspaces, project folders, output files, workflows, and assets through your file system. Local settings in browser IndexedDB can be removed through browser site-data controls, the App's reset settings feature, or future clearing tools.
+### Cross-Border Processing
 
-Deleting local data may not delete data already transmitted to LM Studio / ComfyUI endpoints you configured, or to external APIs triggered by custom workflows. Please use the relevant service's policies, logs, and deletion mechanisms.
+These providers process data under their own privacy policies. Data may be processed outside Taiwan, including in the United States.
 
-## 7. Children and Sensitive Data
+## 6. Website Storage, Analytics, and Telemetry
 
-The App is not specifically designed for children. You should not input highly sensitive personal data, children's data, medical data, financial data, identity documents, confidential business data, or protected third-party content unless you have lawful authorization or consent.
+The website stores language and appearance preferences in your browser. Cloudflare Web Analytics is not currently enabled. Cloudflare and other infrastructure providers may still process network data needed to deliver, secure, and protect the website from abuse.
 
-## 8. Security
+The App does not send usage analytics, automatic crash reports, or advertising-tracking data by default. If optional analytics, marketing, or other data uses are introduced, we will provide notice first and consent or opt-out choices where required by law.
 
-Animavyr uses a local-first design, but local security still depends on your device, browser, workspace location, local LM Studio / ComfyUI endpoints, external APIs that custom workflows may connect to, and network environment. You should use backups, disk encryption, permission controls, anti-malware tools, and trusted endpoint settings as appropriate.
+## 7. Data Uses, Retention, and Your Rights
 
-## 9. Policy Updates
+| Data | Main Purpose | Retention Period |
+| --- | --- | --- |
+| License and transaction records | Providing licensing, meeting legal obligations, and resolving disputes | As needed to provide licensing, meet legal obligations, and resolve disputes |
+| Support records | Responding and resolving issues | 12 months after resolution, then deletion or de-identification, except where continued retention is necessary for legal, transaction, or dispute purposes |
+| Abuse-prevention identifiers and counters | Preventing abuse | Expire according to their purpose; current website-form rate-limit records last approximately 10 minutes |
 
-This policy may be updated as product features, distribution methods, platform requirements, or legal requirements change. Material changes will be notified through the App, website, release page, or another reasonable method.
+Third-party logs and backups follow their providers' retention rules.
+
+Under Taiwan's Personal Data Protection Act, contact support@animavyr.com to request access to, copies of, correction of, restriction of processing of, or deletion of personal data we hold. We will use the minimum necessary identity verification and respond within the applicable legal time limits. Deleting local data does not automatically delete data already sent to third-party endpoints or services. We handle third-party-held data to the extent we control it or can assist.
+
+## 8. Security, Minors, and Policy Updates
+
+We take reasonable measures to protect data we handle, but no device or network can be guaranteed completely secure. Protect your device, licenses, and backups. If a data breach may affect you, we will provide notice as required by law. Use by minors must comply with local law and guardian-consent requirements.
+
+Policy versions are identified by the displayed date. Material changes will be notified through the website, App, or GitHub Release notes, with consent obtained where required by law. The website provides the current version, and the App includes a copy for offline reading.

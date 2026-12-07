@@ -11,9 +11,17 @@ The current default installer is unsigned. Verify the source URL and SHA-256 bef
 ## LM Studio or ComfyUI cannot connect
 
 - Confirm the service is running.
-- Confirm the endpoint configured in Animavyr matches the service address and port.
+- Confirm the endpoint configured in Animavyr matches the service address and port (local or LAN).
+- Complete both third-party endpoint confirmation checkboxes on first endpoint save, connection test, or model fetch.
 - Check the service's own logs and firewall settings.
+- If ComfyUI is unavailable, restore the service connection before parsing workflow nodes and parameters.
 - Review whether an imported workflow or custom node expects an external endpoint.
+
+## Blender Bridge or ComfyUI Node I/O Labeler does not appear
+
+- **Blender Bridge**: Install only one ZIP matching your Blender version (Extension ZIP for Blender 4.2+, Legacy Add-on ZIP for Blender 4.0 / 4.1), enable it in Preferences, and restart Blender.
+- **ComfyUI Node I/O Labeler**: Confirm `animavyr_node_io_labeler/` is extracted directly inside `ComfyUI/custom_nodes/`, remove any older `comfyui-node-io-labeler/` folder, restart ComfyUI, and refresh your browser. Verify your ComfyUI frontend supports extension commands, keybindings, node menu items, and graph change transactions.
+- Remember that the Animavyr App's built-in updater updates only the App; update companion tools separately from the GitHub Release page.
 
 ## A project or media file is unavailable
 
