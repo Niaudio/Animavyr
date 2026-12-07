@@ -8,60 +8,59 @@ Before the first endpoint save, connection test, or model fetch, confirm both th
 
 Animavyr is a local-first creative production workspace for animation creators, storytellers, and AI-assisted visual pipelines.
 
-[Download Animavyr v0.19.0 (Windows x64)](https://github.com/Niaudio/Animavyr/releases/tag/v0.19.0) · [Latest Release](https://github.com/Niaudio/Animavyr/releases/latest) · [繁體中文](README.zh-TW.md)
+[Download the latest Windows release](https://github.com/Niaudio/Animavyr/releases/latest) · [Release Notes](https://github.com/Niaudio/Animavyr/releases) · [繁體中文](README.zh-TW.md)
 
 > This public repository contains product information, documentation, issue tracking, and official release downloads. The Animavyr application source code is not published here and remains proprietary.
 
 **Developed by Animavyr Core Team**<br>
 **Releases published by `niaudio-release-bot`**
 
-## Highlights (v0.19.0)
+## What Animavyr Does
 
-- Organize stories, characters, worlds, audio, motion, keyframes, storyboards, and exports in one local-first workspace, with shared personal and project categories and tags.
-- Keep project files and imported media in a user-selected local workspace with original filenames preserved.
-- Connect to user-managed LM Studio and ComfyUI services (local or LAN) when AI features are needed, including Animavyr Partner conversations and customizable personalities.
-- Choose Text to Video (T2V), Image to Video (I2V), Video to Video (V2V), or Reference to Video (R2V) per Cut in Keyframes, with ComfyUI workflow defaults, project overrides, conditional rule priorities, and a Generation Center for queue monitoring and cancellation.
-- Integrate with external creative tools, including Blender via the optional Blender Bridge, Audacity for audio editing and export, external drawing editors, and the optional ComfyUI Node I/O Labeler.
-- Receive signed App updates through the built-in updater in **About / License** (the App updater manages Animavyr only; optional companion tools are installed and updated separately).
+Animavyr brings the full animation pre-production and AI-assisted visual pipeline into a single local-first desktop workspace. All project data, media assets, and workflows stay in the local workspace folder you choose—preserving original filenames and giving you full control over backups and local AI services.
+
+### Core Production Modules
+
+- **Story & Dialogue**: Write and organize chapters and story fragments, preview concept sketches, record and link episode dialogue to shots, and collaborate with **Animavyr Partner** (with built-in or customizable character personalities) and AI story analysis via your own LM Studio endpoint.
+- **Characters & World**: Manage character and scene asset libraries, control 3D camera angles for visual continuity, explore 360° VR panoramas in World View, and organize assets across projects with shared personal and project categories and tags.
+- **Audio & Motions**: Organize project audio and motion reference libraries, favorite and filter motion assets, batch-assign audio and motion references to multiple Cuts, and create or export `.aup3` audio projects through Audacity integration.
+- **Keyframes & ComfyUI Workflows**: Edit shot descriptions and ComfyUI prompts in separate tabs, choose Text to Video (T2V), Image to Video (I2V), Video to Video (V2V), or Reference to Video (R2V) per Cut, and configure global defaults, project overrides, and prioritized conditional workflow rules. Update App-managed ComfyUI workflow JSONs with compatibility previews and single-version restore.
+- **Generation Center**: Monitor queued and running ComfyUI tasks with prompt previews, elapsed time, and results; jump back to source items, cancel requests, and let finished batches prioritize waiting tasks that share the same workflow and endpoint.
+- **Storyboard & Production**: Edit action and dialogue side by side, manage multiple Cut videos and independent HD upscale tracking per version, inspect project-wide production health, and export NLE project files.
+- **External Creative Tools**: Connect with external drawing editors, Audacity for audio editing, Blender via the optional **Blender Bridge** (including shared episode workspaces and timeline-synced motion reference previews), and ComfyUI via the optional **ComfyUI Node I/O Labeler**.
+- **Built-in App Updater**: Check for and install signed Animavyr App updates in **About / License** after your confirmation. Optional companion tools are installed and updated separately.
 
 ## Editions and Add-ons
 
 Animavyr is distributed as one Windows x64 application with edition feature gating:
 
-- **Pure Soul**: Free core workspace for organizing stories, assets, and foundational production workflows.
-- **Hybrid Soul** and **Sovereign Soul**: Paid one-time editions unlocking expanded AI, ComfyUI workflow, batch generation, and production features.
-- **Production Pack**: Optional add-on for audio and motion asset organization, 360° VR panoramas in World View, dialogue version tracking, production progress tracking, and NLE project export.
+- **Pure Soul**: Free core workspace for local story, asset, and foundational production management.
+- **Hybrid Soul** and **Sovereign Soul**: Paid one-time editions unlocking expanded AI assistance, ComfyUI workflow automation, batch generation, and advanced production features.
+- **Production Pack**: Optional add-on providing audio and motion asset organization, 360° VR panoramas in World View, dialogue version tracking, production progress tracking, and NLE project export.
 
-In **v0.19.0**, the in-app purchase buttons for paid editions and Production Pack show **Coming soon**. Gumroad acts as merchant of record and license key issuer; activating a Gumroad key requires an App version that supports it. See [EULA.md](EULA.md) and [PRIVACY.md](PRIVACY.md) for full terms.
+Paid licenses are one-time, non-subscription licenses; Gumroad acts as merchant of record and license key issuer (activating a Gumroad key requires an App version that supports it). See [EULA.md](EULA.md) and [PRIVACY.md](PRIVACY.md) for governing terms.
 
 ## Download
 
-Current public release: **[Animavyr v0.19.0](https://github.com/Niaudio/Animavyr/releases/tag/v0.19.0)**
-
-- [Latest release page](https://github.com/Niaudio/Animavyr/releases/latest)
+- [Latest release page (version notes, checksums, and companion tools)](https://github.com/Niaudio/Animavyr/releases/latest)
 - [Direct Windows x64 installer (`Animavyr-Setup-x64.exe`)](https://github.com/Niaudio/Animavyr/releases/latest/download/Animavyr-Setup-x64.exe)
-- [Versioned Windows x64 installer (`Animavyr_0.19.0_x64-setup.exe`)](https://github.com/Niaudio/Animavyr/releases/download/v0.19.0/Animavyr_0.19.0_x64-setup.exe)
 
 Animavyr currently distributes an unsigned NSIS installer. Windows may display an unknown-publisher or SmartScreen warning. Verify the attached `.sha256` checksum before installation.
 
-### Optional Companion Tools (v0.19.0 Release)
+### Optional Companion Tools
 
-These tools are optional, distributed as separate downloads on the release page, and are not bundled into the App installer or managed by the App updater:
+Optional companion packages are attached separately to each [GitHub Release](https://github.com/Niaudio/Animavyr/releases/latest) (not bundled into the App installer or managed by the App updater):
 
-- **Blender Bridge 0.1.1** (`GPL-3.0-or-later`) — for Animavyr **0.19.0**:
-  - Blender 4.2+: [Extension ZIP](https://github.com/Niaudio/Animavyr/releases/download/v0.19.0/Animavyr-Blender-Bridge_0.1.1_blender-4.2plus.zip) (**Get Extensions → Install from Disk**)
-  - Blender 4.0 / 4.1: [Legacy Add-on ZIP](https://github.com/Niaudio/Animavyr/releases/download/v0.19.0/Animavyr-Blender-Bridge_0.1.1_legacy-blender-4.0-4.1.zip) (**Add-ons → Install**)
-- **ComfyUI Node I/O Labeler 0.1.0** (`MIT License`):
-  - [Labeler ZIP](https://github.com/Niaudio/Animavyr/releases/download/v0.19.0/Animavyr-ComfyUI-Node-IO-Labeler_0.1.0.zip) — extract `animavyr_node_io_labeler/` into `ComfyUI/custom_nodes/`
+- **Blender Bridge** (`GPL-3.0-or-later`) — Extension ZIP for Blender 4.2+ and Legacy Add-on ZIP for Blender 4.0 / 4.1.
+- **ComfyUI Node I/O Labeler** (`MIT License`) — Custom node frontend extension for marking Input and Output node titles in ComfyUI.
 
-Verify optional component ZIPs against `components.sha256` and `Animavyr_0.19.0_public-manifest.json` on the release page.
+See [Installation](docs/installation.md) for setup and checksum verification steps.
 
 ## System Requirements
 
 - Windows 10 or Windows 11, 64-bit.
 - LM Studio, ComfyUI, Blender, and Audacity are optional, separately installed tools.
-- Optional Blender Bridge requires Blender 4.2+ (Extension) or Blender 4.0 / 4.1 (Legacy Add-on). Optional ComfyUI Node I/O Labeler requires a ComfyUI frontend supporting extension commands, keybindings, node menu items, and graph change transactions.
-- GPU and VRAM requirements depend on the models and workflows selected by the user.
+- GPU, RAM, and VRAM requirements depend on the models and workflows selected by the user.
 
 See [System Requirements](docs/system-requirements.md) and [Installation](docs/installation.md).
 
@@ -72,7 +71,7 @@ See [System Requirements](docs/system-requirements.md) and [Installation](docs/i
 - [System Requirements](docs/system-requirements.md)
 - [Privacy and Local AI](docs/privacy-and-local-ai.md)
 - [Troubleshooting](docs/troubleshooting.md)
-- [Changelog](CHANGELOG.md)
+- [Releases & Version Notes](https://github.com/Niaudio/Animavyr/releases)
 - [Security Reporting](SECURITY.md)
 
 ## Issues

@@ -17,10 +17,11 @@
 - 若 ComfyUI 無法連線，請先恢復服務連線，再解析工作流節點與參數。
 - 檢查匯入的工作流或自訂節點是否需要外部服務位址。
 
-## Blender Bridge 或 ComfyUI Node I/O Labeler 未顯示
+## 外部創作工具（Blender Bridge、ComfyUI Labeler、Audacity）
 
 - **Blender Bridge**：請確認只安裝符合 Blender 版本的單一 ZIP（Blender 4.2 以上用 Extension ZIP；4.0／4.1 用 Legacy Add-on ZIP），於偏好設定啟用後重新啟動 Blender。
 - **ComfyUI Node I/O Labeler**：確認 `animavyr_node_io_labeler/` 已直接解壓至 `ComfyUI/custom_nodes/`，若存在舊的 `comfyui-node-io-labeler/` 請先移出，接著重啟 ComfyUI 並重新整理瀏覽器；同時確認 ComfyUI 前端支援擴充命令、快捷鍵、節點選單與 graph change transaction。
+- **Audacity**：從 Animavyr 建立或匯出 `.aup3` 工程前，請先在**進階設定**執行 Audacity 連線測試並依操作說明確認已啟用自動化功能。
 - 請注意，Animavyr App 內建更新器只更新 App 本身，選用配套工具須從 GitHub Release 頁面另行下載更新。
 
 ## 專案或媒體檔案無法使用

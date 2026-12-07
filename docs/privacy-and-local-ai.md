@@ -16,4 +16,4 @@ When LM Studio or ComfyUI features are used, Animavyr sends task data (such as p
 
 Online paid-license activation sends only the necessary license identifier, a randomly generated installation identifier (without hardware fingerprints or computer names), and verification data—never your stories or creative assets. Gumroad serves as merchant of record and license key issuer for licenses sold through its platform. App updates and installer downloads are served via GitHub.
 
-See the full [Privacy Policy](../PRIVACY.md) (updated 2026-11-26) for the governing details.
+See the full [Privacy Policy](../PRIVACY.md) for the governing details.
