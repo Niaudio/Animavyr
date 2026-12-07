@@ -1,19 +1,10 @@
 # Animavyr
 
-## Third-party endpoint notice
-
-You are connecting third-party tools that you install and manage yourself. Animavyr does not include or host any model and does not review outputs. Make sure your use complies with applicable laws, model licenses, and Section 6 of the Terms of Service.
-
-Before the first endpoint save, connection test, or model fetch, confirm both the prohibited-use and model/workflow-license statements. The versioned, timestamped receipt is stored locally; clearing app data requires confirmation again.
-
 Animavyr is a local-first creative production workspace for animation creators, storytellers, and AI-assisted visual pipelines.
 
 [Download the latest Windows release](https://github.com/Niaudio/Animavyr/releases/latest) · [Release Notes](https://github.com/Niaudio/Animavyr/releases) · [繁體中文](README.zh-TW.md)
 
 > This public repository contains product information, documentation, issue tracking, and official release downloads. The Animavyr application source code is not published here and remains proprietary.
-
-**Developed by Animavyr Core Team**<br>
-**Releases published by `niaudio-release-bot`**
 
 ## What Animavyr Does
 
@@ -63,6 +54,12 @@ See [Installation](docs/installation.md) for setup and checksum verification ste
 - GPU, RAM, and VRAM requirements depend on the models and workflows selected by the user.
 
 See [System Requirements](docs/system-requirements.md) and [Installation](docs/installation.md).
+
+## Third-party endpoint notice
+
+You are connecting third-party tools that you install and manage yourself. Animavyr does not include or host any model and does not review outputs. Make sure your use complies with applicable laws, model licenses, and Section 6 of the Terms of Service.
+
+Before the first endpoint save, connection test, or model fetch, confirm both the prohibited-use and model/workflow-license statements. The versioned, timestamped receipt is stored locally; clearing app data requires confirmation again.
 
 ## Documentation
 

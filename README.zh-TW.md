@@ -1,14 +1,5 @@
 # Animavyr
 
-## 第三方端點使用提醒
-
-你正在連接自行安裝與管理的第三方工具。Animavyr 不內建或託管任何模型，也不審查輸出內容。請確保你的使用符合適用法律、模型授權與服務條款第 6 條。
-
-首次儲存端點、測試連線或抓取模型時，須確認禁止用途與模型／工作流授權兩項聲明。含版本及時間的確認紀錄只保存在本機；清除 App 資料後需再次確認。
-
-**Developed by Animavyr Core Team**<br>
-**Releases published by `niaudio-release-bot`**
-
 Animavyr 是為動畫創作者、故事工作者與 AI 視覺工作流打造的 local-first 創作製作空間。
 
 [下載最新版 Windows App](https://github.com/Niaudio/Animavyr/releases/latest) · [版本更新說明](https://github.com/Niaudio/Animavyr/releases) · [English](README.md)
@@ -63,6 +54,12 @@ Animavyr 目前提供未簽署的 NSIS 安裝程式，因此 Windows 可能顯�
 - GPU、RAM 與 VRAM 需求取決於使用者選擇的模型與工作流。
 
 請參閱[系統需求](docs/system-requirements.zh-TW.md)與[安裝說明](docs/installation.zh-TW.md)。
+
+## 第三方端點使用提醒
+
+你正在連接自行安裝與管理的第三方工具。Animavyr 不內建或託管任何模型，也不審查輸出內容。請確保你的使用符合適用法律、模型授權與服務條款第 6 條。
+
+首次儲存端點、測試連線或抓取模型時，須確認禁止用途與模型／工作流授權兩項聲明。含版本及時間的確認紀錄只保存在本機；清除 App 資料後需再次確認。
 
 ## 文件
 
